@@ -1,0 +1,1838 @@
+{
+  "schema": "sc2013.rcq_opcodes.v1",
+  "pe_identity": {
+    "product": "SimCity (2013)",
+    "distribution": "Windows x86 EA App retail",
+    "version": "10.3.6.0",
+    "image_base": "0x00400000",
+    "size_of_image": "0x00C6E000",
+    "time_date_stamp": "0x69EBFE4D"
+  },
+  "handler_table_va": "0x00de5638",
+  "play_va": "0x0047a520",
+  "sentinel_end_op": "0x49",
+  "opcode_count": 73,
+  "opcodes": [
+    {
+      "op": 0,
+      "op_hex": "0x00",
+      "name": "AddRef",
+      "size_rule": "fixed:4",
+      "operands": [],
+      "d3d9": "IUnknown::AddRef (IDirect3DDevice9 vtbl+0x004)",
+      "handler_va": "0x00479b50",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 1,
+      "op_hex": "0x01",
+      "name": "Release",
+      "size_rule": "fixed:4",
+      "operands": [],
+      "d3d9": "IUnknown::Release (IDirect3DDevice9 vtbl+0x008)",
+      "handler_va": "0x00479b60",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 2,
+      "op_hex": "0x02",
+      "name": "DrawPrimitive",
+      "size_rule": "fixed:16",
+      "operands": [
+        {
+          "name": "PrimitiveType",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "StartVertex",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "PrimitiveCount",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::DrawPrimitive (vtbl+0x144)",
+      "handler_va": "0x0047a570",
+      "observed": 39028,
+      "status": "observed"
+    },
+    {
+      "op": 3,
+      "op_hex": "0x03",
+      "name": "DrawIndexedPrimitive",
+      "size_rule": "fixed:28",
+      "operands": [
+        {
+          "name": "PrimitiveType",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "BaseVertexIndex",
+          "type": "i32",
+          "bytes": 4
+        },
+        {
+          "name": "MinVertexIndex",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "NumVertices",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "StartIndex",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "PrimitiveCount",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::DrawIndexedPrimitive (vtbl+0x148)",
+      "handler_va": "0x0047a5a0",
+      "observed": 1398938,
+      "status": "observed"
+    },
+    {
+      "op": 4,
+      "op_hex": "0x04",
+      "name": "SetStreamSource",
+      "size_rule": "fixed:20",
+      "operands": [
+        {
+          "name": "StreamNumber",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pStreamData",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DVertexBuffer9"
+        },
+        {
+          "name": "OffsetInBytes",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Stride",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetStreamSource (vtbl+0x190)",
+      "handler_va": "0x0047a5f0",
+      "observed": 1522791,
+      "status": "observed"
+    },
+    {
+      "op": 5,
+      "op_hex": "0x05",
+      "name": "SetStreamSourceFreq",
+      "size_rule": "fixed:12",
+      "operands": [
+        {
+          "name": "StreamNumber",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Divider",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetStreamSourceFreq (vtbl+0x198)",
+      "handler_va": "0x0047a620",
+      "observed": 707816,
+      "status": "observed"
+    },
+    {
+      "op": 6,
+      "op_hex": "0x06",
+      "name": "SetVertexDeclaration",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "pDecl",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DVertexDeclaration9"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetVertexDeclaration (vtbl+0x15c)",
+      "handler_va": "0x0047a650",
+      "observed": 672107,
+      "status": "observed"
+    },
+    {
+      "op": 7,
+      "op_hex": "0x07",
+      "name": "SetIndices",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "pIndexData",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DIndexBuffer9"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetIndices (vtbl+0x1a0)",
+      "handler_va": "0x0047a670",
+      "observed": 679358,
+      "status": "observed"
+    },
+    {
+      "op": 8,
+      "op_hex": "0x08",
+      "name": "TestCooperativeLevel",
+      "size_rule": "fixed:4",
+      "operands": [],
+      "d3d9": "IDirect3DDevice9::TestCooperativeLevel (vtbl+0x00c)",
+      "handler_va": "0x00479b70",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 9,
+      "op_hex": "0x09",
+      "name": "BeginScene",
+      "size_rule": "fixed:4",
+      "operands": [],
+      "d3d9": "IDirect3DDevice9::BeginScene (vtbl+0x0a4)",
+      "handler_va": "0x00479b80",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 10,
+      "op_hex": "0x0a",
+      "name": "EndScene",
+      "size_rule": "fixed:4",
+      "operands": [],
+      "d3d9": "IDirect3DDevice9::EndScene (vtbl+0x0a8)",
+      "handler_va": "0x00479b90",
+      "observed": 300,
+      "status": "observed"
+    },
+    {
+      "op": 11,
+      "op_hex": "0x0b",
+      "name": "BeginStateBlock",
+      "size_rule": "fixed:4",
+      "operands": [],
+      "d3d9": "IDirect3DDevice9::BeginStateBlock (vtbl+0x0f0)",
+      "handler_va": "0x00479ba0",
+      "observed": 0,
+      "status": "unobserved",
+      "notes": "Guest handler 0x00479ba0 calls IDirect3DDevice9::BeginStateBlock (vtbl+0x0f0). Do not confuse with EndStateBlock (op 0x1f)."
+    },
+    {
+      "op": 12,
+      "op_hex": "0x0c",
+      "name": "SetCursorProperties",
+      "size_rule": "fixed:16",
+      "operands": [
+        {
+          "name": "XHotSpot",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "YHotSpot",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pCursorBitmap",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DSurface9"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetCursorProperties (vtbl+0x028)",
+      "handler_va": "0x0047a690",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 13,
+      "op_hex": "0x0d",
+      "name": "SetDialogBoxMode",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "bEnableDialogs",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetDialogBoxMode (vtbl+0x050)",
+      "handler_va": "0x0047a6c0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 14,
+      "op_hex": "0x0e",
+      "name": "Reset",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "pPresentationParameters",
+          "type": "guest_ptr",
+          "bytes": 4,
+          "external": "D3DPRESENT_PARAMETERS (56 bytes, caller-owned until Play completes)"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::Reset (vtbl+0x040)",
+      "handler_va": "0x0047a6e0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 15,
+      "op_hex": "0x0f",
+      "name": "Present",
+      "size_rule": "var:4+opt_struct(16)+opt_struct(16)+8",
+      "operands": [
+        {
+          "name": "pSourceRect",
+          "type": "opt_struct",
+          "struct_type": "RECT",
+          "struct_size": 16,
+          "flag_bytes": 4
+        },
+        {
+          "name": "pDestRect",
+          "type": "opt_struct",
+          "struct_type": "RECT",
+          "struct_size": 16,
+          "flag_bytes": 4
+        },
+        {
+          "name": "hDestWindowOverride",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pDirtyRegion",
+          "type": "guest_ptr",
+          "bytes": 4,
+          "external": "RGNDATA* (nullable, external)"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::Present (vtbl+0x044); sets player+0x1e=1 and player+0x1d=1 if D3DERR_DEVICELOST",
+      "handler_va": "0x00479ce0",
+      "observed": 300,
+      "status": "observed"
+    },
+    {
+      "op": 16,
+      "op_hex": "0x10",
+      "name": "UpdateSurface",
+      "size_rule": "var:4+4+opt_struct(16)+4+opt_struct(8)",
+      "operands": [
+        {
+          "name": "pSourceSurface",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DSurface9"
+        },
+        {
+          "name": "pSourceRect",
+          "type": "opt_struct",
+          "struct_type": "RECT",
+          "struct_size": 16,
+          "flag_bytes": 4
+        },
+        {
+          "name": "pDestinationSurface",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DSurface9"
+        },
+        {
+          "name": "pDestPoint",
+          "type": "opt_struct",
+          "struct_type": "POINT",
+          "struct_size": 8,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::UpdateSurface (vtbl+0x078)",
+      "handler_va": "0x0047a700",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 17,
+      "op_hex": "0x11",
+      "name": "UpdateTexture",
+      "size_rule": "fixed:12",
+      "operands": [
+        {
+          "name": "pSourceTexture",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DBaseTexture9"
+        },
+        {
+          "name": "pDestinationTexture",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DBaseTexture9"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::UpdateTexture (vtbl+0x07c)",
+      "handler_va": "0x0047a780",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 18,
+      "op_hex": "0x12",
+      "name": "StretchRect",
+      "size_rule": "var:4+4+opt_struct(16)+4+opt_struct(16)+4",
+      "operands": [
+        {
+          "name": "pSourceSurface",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DSurface9"
+        },
+        {
+          "name": "pSourceRect",
+          "type": "opt_struct",
+          "struct_type": "RECT",
+          "struct_size": 16,
+          "flag_bytes": 4
+        },
+        {
+          "name": "pDestSurface",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DSurface9"
+        },
+        {
+          "name": "pDestRect",
+          "type": "opt_struct",
+          "struct_type": "RECT",
+          "struct_size": 16,
+          "flag_bytes": 4
+        },
+        {
+          "name": "Filter",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::StretchRect (vtbl+0x088)",
+      "handler_va": "0x0047a7a0",
+      "observed": 300,
+      "status": "observed"
+    },
+    {
+      "op": 19,
+      "op_hex": "0x13",
+      "name": "ColorFill",
+      "size_rule": "var:4+4+opt_struct(16)+4",
+      "operands": [
+        {
+          "name": "pSurface",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DSurface9"
+        },
+        {
+          "name": "pRect",
+          "type": "opt_struct",
+          "struct_type": "RECT",
+          "struct_size": 16,
+          "flag_bytes": 4
+        },
+        {
+          "name": "color",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::ColorFill (vtbl+0x08c)",
+      "handler_va": "0x0047a830",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 20,
+      "op_hex": "0x14",
+      "name": "SetRenderTarget",
+      "size_rule": "fixed:12",
+      "operands": [
+        {
+          "name": "RenderTargetIndex",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pRenderTarget",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DSurface9"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetRenderTarget (vtbl+0x094)",
+      "handler_va": "0x0047a880",
+      "observed": 45495,
+      "status": "observed"
+    },
+    {
+      "op": 21,
+      "op_hex": "0x15",
+      "name": "SetDepthStencilSurface",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "pNewZStencil",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DSurface9"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetDepthStencilSurface (vtbl+0x09c)",
+      "handler_va": "0x0047a8b0",
+      "observed": 9979,
+      "status": "observed"
+    },
+    {
+      "op": 22,
+      "op_hex": "0x16",
+      "name": "Clear",
+      "size_rule": "var:4+4+opt_array(Count*16)+16",
+      "operands": [
+        {
+          "name": "Count",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pRects",
+          "type": "opt_array",
+          "count_field": "Count",
+          "elem_type": "D3DRECT",
+          "elem_size": 16,
+          "pad16_hdr": false
+        },
+        {
+          "name": "Flags",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Color",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Z",
+          "type": "f32",
+          "bytes": 4
+        },
+        {
+          "name": "Stencil",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::Clear (vtbl+0x0ac)",
+      "handler_va": "0x0047a8d0",
+      "observed": 5787,
+      "status": "observed"
+    },
+    {
+      "op": 23,
+      "op_hex": "0x17",
+      "name": "SetTransform",
+      "size_rule": "var:4+4+opt_struct(64)",
+      "operands": [
+        {
+          "name": "State",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pMatrix",
+          "type": "opt_struct",
+          "struct_type": "D3DMATRIX",
+          "struct_size": 64,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetTransform (vtbl+0x0b0)",
+      "handler_va": "0x0047a970",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 24,
+      "op_hex": "0x18",
+      "name": "MultiplyTransform",
+      "size_rule": "var:4+4+opt_struct(64)",
+      "operands": [
+        {
+          "name": "State",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pMatrix",
+          "type": "opt_struct",
+          "struct_type": "D3DMATRIX",
+          "struct_size": 64,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::MultiplyTransform (vtbl+0x0b8)",
+      "handler_va": "0x0047a9d0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 25,
+      "op_hex": "0x19",
+      "name": "SetViewport",
+      "size_rule": "var:4+opt_struct(24)",
+      "operands": [
+        {
+          "name": "pViewport",
+          "type": "opt_struct",
+          "struct_type": "D3DVIEWPORT9",
+          "struct_size": 24,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetViewport (vtbl+0x0bc)",
+      "handler_va": "0x00479bb0",
+      "observed": 40562,
+      "status": "observed"
+    },
+    {
+      "op": 26,
+      "op_hex": "0x1a",
+      "name": "SetMaterial",
+      "size_rule": "var:4+opt_struct(68)",
+      "operands": [
+        {
+          "name": "pMaterial",
+          "type": "opt_struct",
+          "struct_type": "D3DMATERIAL9",
+          "struct_size": 68,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetMaterial (vtbl+0x0c4)",
+      "handler_va": "0x00479bf0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 27,
+      "op_hex": "0x1b",
+      "name": "SetLight",
+      "size_rule": "var:4+4+opt_struct(104)",
+      "operands": [
+        {
+          "name": "Index",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pLight",
+          "type": "opt_struct",
+          "struct_type": "D3DLIGHT9",
+          "struct_size": 104,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetLight (vtbl+0x0cc)",
+      "handler_va": "0x0047aa30",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 28,
+      "op_hex": "0x1c",
+      "name": "LightEnable",
+      "size_rule": "fixed:12",
+      "operands": [
+        {
+          "name": "Index",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Enable",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::LightEnable (vtbl+0x0d4)",
+      "handler_va": "0x0047aa90",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 29,
+      "op_hex": "0x1d",
+      "name": "SetClipPlane",
+      "size_rule": "var:4+4+opt_struct(16)",
+      "operands": [
+        {
+          "name": "Index",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pPlane",
+          "type": "opt_struct",
+          "struct_type": "float[4]",
+          "struct_size": 16,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetClipPlane (vtbl+0x0dc)",
+      "handler_va": "0x0047aac0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 30,
+      "op_hex": "0x1e",
+      "name": "SetRenderState",
+      "size_rule": "fixed:12",
+      "operands": [
+        {
+          "name": "State",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Value",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetRenderState (vtbl+0x0e4)",
+      "handler_va": "0x0047ab20",
+      "observed": 551608,
+      "status": "observed"
+    },
+    {
+      "op": 31,
+      "op_hex": "0x1f",
+      "name": "EndStateBlock",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "ppSB",
+          "type": "guest_ptr",
+          "bytes": 4,
+          "external": "IDirect3DStateBlock9** out-pointer in guest memory"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::EndStateBlock (vtbl+0x0f4)",
+      "handler_va": "0x0047ab50",
+      "observed": 0,
+      "status": "unobserved",
+      "notes": "Guest handler 0x0047ab50 calls IDirect3DDevice9::EndStateBlock(IDirect3DStateBlock9** ppSB) (vtbl+0x0f4), NOT SetFVF (SetFVF is op 0x2d at 0x0047ada0)."
+    },
+    {
+      "op": 32,
+      "op_hex": "0x20",
+      "name": "SetClipStatus",
+      "size_rule": "var:4+opt_struct(8)",
+      "operands": [
+        {
+          "name": "pClipStatus",
+          "type": "opt_struct",
+          "struct_type": "D3DCLIPSTATUS9",
+          "struct_size": 8,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetClipStatus (vtbl+0x0f8)",
+      "handler_va": "0x00479c30",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 33,
+      "op_hex": "0x21",
+      "name": "SetTexture",
+      "size_rule": "fixed:12",
+      "operands": [
+        {
+          "name": "Stage",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pTexture",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DBaseTexture9"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetTexture (vtbl+0x104)",
+      "handler_va": "0x0047ab70",
+      "observed": 6029139,
+      "status": "observed"
+    },
+    {
+      "op": 34,
+      "op_hex": "0x22",
+      "name": "SetTextureStageState",
+      "size_rule": "fixed:16",
+      "operands": [
+        {
+          "name": "Stage",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Type",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Value",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetTextureStageState (vtbl+0x10c)",
+      "handler_va": "0x0047aba0",
+      "observed": 54708,
+      "status": "observed"
+    },
+    {
+      "op": 35,
+      "op_hex": "0x23",
+      "name": "SetSamplerState",
+      "size_rule": "fixed:16",
+      "operands": [
+        {
+          "name": "Sampler",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Type",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Value",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetSamplerState (vtbl+0x114)",
+      "handler_va": "0x0047abd0",
+      "observed": 2017133,
+      "status": "observed"
+    },
+    {
+      "op": 36,
+      "op_hex": "0x24",
+      "name": "ValidateDevice",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "pNumPasses",
+          "type": "guest_ptr",
+          "bytes": 4,
+          "external": "DWORD* out-pointer in guest memory"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::ValidateDevice (vtbl+0x118)",
+      "handler_va": "0x0047ac00",
+      "observed": 0,
+      "status": "unobserved",
+      "notes": "Guest handler 0x0047ac00 calls IDirect3DDevice9::ValidateDevice(DWORD* pNumPasses) (vtbl+0x118), NOT BeginStateBlock (op 0x0b)."
+    },
+    {
+      "op": 37,
+      "op_hex": "0x25",
+      "name": "SetPaletteEntries",
+      "size_rule": "var:4+4+opt_struct(1024)",
+      "operands": [
+        {
+          "name": "PaletteNumber",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pEntries",
+          "type": "opt_struct",
+          "struct_type": "PALETTEENTRY[256]",
+          "struct_size": 1024,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetPaletteEntries (vtbl+0x11c)",
+      "handler_va": "0x0047ac20",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 38,
+      "op_hex": "0x26",
+      "name": "SetCurrentTexturePalette",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "PaletteNumber",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetCurrentTexturePalette (vtbl+0x124)",
+      "handler_va": "0x0047ac80",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 39,
+      "op_hex": "0x27",
+      "name": "SetScissorRect",
+      "size_rule": "var:4+opt_struct(16)",
+      "operands": [
+        {
+          "name": "pRect",
+          "type": "opt_struct",
+          "struct_type": "RECT",
+          "struct_size": 16,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetScissorRect (vtbl+0x12c)",
+      "handler_va": "0x00479c70",
+      "observed": 900,
+      "status": "observed"
+    },
+    {
+      "op": 40,
+      "op_hex": "0x28",
+      "name": "SetSoftwareVertexProcessing",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "bSoftware",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetSoftwareVertexProcessing (vtbl+0x134)",
+      "handler_va": "0x0047aca0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 41,
+      "op_hex": "0x29",
+      "name": "SetNPatchMode",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "nSegments",
+          "type": "f32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetNPatchMode (vtbl+0x13c)",
+      "handler_va": "0x00479cb0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 42,
+      "op_hex": "0x2a",
+      "name": "DrawPrimitiveUP",
+      "size_rule": "fixed:20",
+      "operands": [
+        {
+          "name": "PrimitiveType",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "PrimitiveCount",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pVertexStreamZeroData",
+          "type": "guest_ptr",
+          "bytes": 4,
+          "external": "vertex_count(PrimitiveType, PrimitiveCount) * Stride bytes in guest memory"
+        },
+        {
+          "name": "VertexStreamZeroStride",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::DrawPrimitiveUP (vtbl+0x14c)",
+      "handler_va": "0x0047acc0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 43,
+      "op_hex": "0x2b",
+      "name": "DrawIndexedPrimitiveUP",
+      "size_rule": "fixed:36",
+      "operands": [
+        {
+          "name": "PrimitiveType",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "MinVertexIndex",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "NumVertices",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "PrimitiveCount",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pIndexData",
+          "type": "guest_ptr",
+          "bytes": 4,
+          "external": "index_count(PrimitiveType, PrimitiveCount) * (IndexDataFormat==102?4:2) bytes"
+        },
+        {
+          "name": "IndexDataFormat",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pVertexStreamZeroData",
+          "type": "guest_ptr",
+          "bytes": 4,
+          "external": "(MinVertexIndex + NumVertices) * Stride bytes"
+        },
+        {
+          "name": "VertexStreamZeroStride",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::DrawIndexedPrimitiveUP (vtbl+0x150)",
+      "handler_va": "0x0047acf0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 44,
+      "op_hex": "0x2c",
+      "name": "ProcessVertices",
+      "size_rule": "fixed:28",
+      "operands": [
+        {
+          "name": "SrcStartIndex",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "DestIndex",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "VertexCount",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pDestBuffer",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DVertexBuffer9"
+        },
+        {
+          "name": "pVertexDecl",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DVertexDeclaration9"
+        },
+        {
+          "name": "Flags",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::ProcessVertices (vtbl+0x154)",
+      "handler_va": "0x0047ad50",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 45,
+      "op_hex": "0x2d",
+      "name": "SetFVF",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "FVF",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetFVF (vtbl+0x164)",
+      "handler_va": "0x0047ada0",
+      "observed": 0,
+      "status": "unobserved",
+      "notes": "Guest handler 0x0047ada0 calls IDirect3DDevice9::SetFVF(DWORD FVF) (vtbl+0x164), NOT ApplyStateBlock. Calling SetFVF invalidates any bound vertex declaration on D3D9 devices."
+    },
+    {
+      "op": 46,
+      "op_hex": "0x2e",
+      "name": "SetVertexShader",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "pShader",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DVertexShader9"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetVertexShader (vtbl+0x170)",
+      "handler_va": "0x0047adc0",
+      "observed": 173131,
+      "status": "observed"
+    },
+    {
+      "op": 47,
+      "op_hex": "0x2f",
+      "name": "SetPixelShader",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "pShader",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DPixelShader9"
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetPixelShader (vtbl+0x1ac)",
+      "handler_va": "0x0047ade0",
+      "observed": 104087,
+      "status": "observed"
+    },
+    {
+      "op": 48,
+      "op_hex": "0x30",
+      "name": "DrawRectPatch",
+      "size_rule": "var:4+4+opt_struct(16)+opt_struct(28)",
+      "operands": [
+        {
+          "name": "Handle",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pNumSegs",
+          "type": "opt_struct",
+          "struct_type": "float[4]",
+          "struct_size": 16,
+          "flag_bytes": 4
+        },
+        {
+          "name": "pRectPatchInfo",
+          "type": "opt_struct",
+          "struct_type": "D3DRECTPATCH_INFO",
+          "struct_size": 28,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::DrawRectPatch (vtbl+0x1cc)",
+      "handler_va": "0x0047ae00",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 49,
+      "op_hex": "0x31",
+      "name": "DrawTriPatch",
+      "size_rule": "var:4+4+opt_struct(12)+opt_struct(16)",
+      "operands": [
+        {
+          "name": "Handle",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pNumSegs",
+          "type": "opt_struct",
+          "struct_type": "float[3]",
+          "struct_size": 12,
+          "flag_bytes": 4
+        },
+        {
+          "name": "pTriPatchInfo",
+          "type": "opt_struct",
+          "struct_type": "D3DTRIPATCH_INFO",
+          "struct_size": 16,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::DrawTriPatch (vtbl+0x1d0)",
+      "handler_va": "0x0047ae60",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 50,
+      "op_hex": "0x32",
+      "name": "DeletePatch",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "Handle",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::DeletePatch (vtbl+0x1d4)",
+      "handler_va": "0x0047aec0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 51,
+      "op_hex": "0x33",
+      "name": "SetGammaRamp",
+      "size_rule": "var:4+8+opt_struct(1536)",
+      "operands": [
+        {
+          "name": "iSwapChain",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Flags",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pRamp",
+          "type": "opt_struct",
+          "struct_type": "D3DGAMMARAMP",
+          "struct_size": 1536,
+          "flag_bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetGammaRamp (vtbl+0x054)",
+      "handler_va": "0x0047aee0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 52,
+      "op_hex": "0x34",
+      "name": "SetCursorPosition",
+      "size_rule": "fixed:16",
+      "operands": [
+        {
+          "name": "X",
+          "type": "i32",
+          "bytes": 4
+        },
+        {
+          "name": "Y",
+          "type": "i32",
+          "bytes": 4
+        },
+        {
+          "name": "Flags",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetCursorPosition (vtbl+0x02c)",
+      "handler_va": "0x0047af40",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 53,
+      "op_hex": "0x35",
+      "name": "SetVertexShaderConstantF",
+      "size_rule": "var:4+8+opt_array_pad16(Vector4fCount*16)",
+      "operands": [
+        {
+          "name": "StartRegister",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Vector4fCount",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pConstantData",
+          "type": "opt_array",
+          "count_field": "Vector4fCount",
+          "elem_type": "float4",
+          "elem_size": 16,
+          "pad16_hdr": true
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetVertexShaderConstantF (vtbl+0x178)",
+      "handler_va": "0x0047af70",
+      "observed": 1814579,
+      "status": "observed",
+      "notes": "Encoder 0x0044bb10 writes hdr = (0xfffffff0 | pad) where pad = (src - (p2 + 4)) & 0xf to preserve 16-byte alignment parity; constant data begins at p2 + pad + 4."
+    },
+    {
+      "op": 54,
+      "op_hex": "0x36",
+      "name": "SetVertexShaderConstantI",
+      "size_rule": "var:4+8+opt_array(Vector4iCount*16)",
+      "operands": [
+        {
+          "name": "StartRegister",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Vector4iCount",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pConstantData",
+          "type": "opt_array",
+          "count_field": "Vector4iCount",
+          "elem_type": "int4",
+          "elem_size": 16,
+          "pad16_hdr": false
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetVertexShaderConstantI (vtbl+0x180)",
+      "handler_va": "0x0047afe0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 55,
+      "op_hex": "0x37",
+      "name": "SetVertexShaderConstantB",
+      "size_rule": "var:4+8+opt_array(BoolCount*4)",
+      "operands": [
+        {
+          "name": "StartRegister",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "BoolCount",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pConstantData",
+          "type": "opt_array",
+          "count_field": "BoolCount",
+          "elem_type": "BOOL",
+          "elem_size": 4,
+          "pad16_hdr": false
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetVertexShaderConstantB (vtbl+0x188)",
+      "handler_va": "0x0047b060",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 56,
+      "op_hex": "0x38",
+      "name": "SetPixelShaderConstantF",
+      "size_rule": "var:4+8+opt_array(Vector4fCount*16)",
+      "operands": [
+        {
+          "name": "StartRegister",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Vector4fCount",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pConstantData",
+          "type": "opt_array",
+          "count_field": "Vector4fCount",
+          "elem_type": "float4",
+          "elem_size": 16,
+          "pad16_hdr": false
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetPixelShaderConstantF (vtbl+0x1b4)",
+      "handler_va": "0x0047b0e0",
+      "observed": 896234,
+      "status": "observed"
+    },
+    {
+      "op": 57,
+      "op_hex": "0x39",
+      "name": "SetPixelShaderConstantI",
+      "size_rule": "var:4+8+opt_array(Vector4iCount*16)",
+      "operands": [
+        {
+          "name": "StartRegister",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Vector4iCount",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pConstantData",
+          "type": "opt_array",
+          "count_field": "Vector4iCount",
+          "elem_type": "int4",
+          "elem_size": 16,
+          "pad16_hdr": false
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetPixelShaderConstantI (vtbl+0x1bc)",
+      "handler_va": "0x0047b160",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 58,
+      "op_hex": "0x3a",
+      "name": "SetPixelShaderConstantB",
+      "size_rule": "var:4+8+opt_array(BoolCount*4)",
+      "operands": [
+        {
+          "name": "StartRegister",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "BoolCount",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pConstantData",
+          "type": "opt_array",
+          "count_field": "BoolCount",
+          "elem_type": "BOOL",
+          "elem_size": 4,
+          "pad16_hdr": false
+        }
+      ],
+      "d3d9": "IDirect3DDevice9::SetPixelShaderConstantB (vtbl+0x1c4)",
+      "handler_va": "0x0047b1e0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 59,
+      "op_hex": "0x3b",
+      "name": "QueryIssueAndRelease",
+      "size_rule": "fixed:12",
+      "operands": [
+        {
+          "name": "pQuery",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DQuery9"
+        },
+        {
+          "name": "dwIssueFlags",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "IDirect3DQuery9::Issue (vtbl+0x18) followed by IUnknown::Release (vtbl+0x08)",
+      "handler_va": "0x0047a460",
+      "observed": 0,
+      "status": "unobserved",
+      "notes": "Calls IDirect3DQuery9::Issue (vtbl+0x18) followed immediately by IUnknown::Release (vtbl+0x08)."
+    },
+    {
+      "op": 60,
+      "op_hex": "0x3c",
+      "name": "D3DPERF_BeginEvent",
+      "size_rule": "var:4+8+opt_wstr(wlen)",
+      "operands": [
+        {
+          "name": "col",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "wlen",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "wszName",
+          "type": "opt_wstr",
+          "len_field": "wlen"
+        }
+      ],
+      "d3d9": "d3d9!D3DPERF_BeginEvent (thunk 0x00a977ce -> IAT 0x00cee87c)",
+      "handler_va": "0x0047a490",
+      "observed": 0,
+      "status": "unobserved",
+      "notes": "If ((wlen * 2 + 2) & 0xffffffff) == 0 (e.g. wlen == 0xffffffff), passes NULL and consumes 0 string bytes; otherwise consumes align4(wlen * 2 + 2) bytes of UTF-16LE including NUL terminator."
+    },
+    {
+      "op": 61,
+      "op_hex": "0x3d",
+      "name": "D3DPERF_EndEvent",
+      "size_rule": "fixed:4",
+      "operands": [],
+      "d3d9": "d3d9!D3DPERF_EndEvent (thunk 0x00a977d4 -> IAT 0x00cee874)",
+      "handler_va": "0x0047a4d0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 62,
+      "op_hex": "0x3e",
+      "name": "D3DPERF_SetMarker",
+      "size_rule": "var:4+8+opt_wstr(wlen)",
+      "operands": [
+        {
+          "name": "col",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "wlen",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "wszName",
+          "type": "opt_wstr",
+          "len_field": "wlen"
+        }
+      ],
+      "d3d9": "d3d9!D3DPERF_SetMarker (thunk 0x00a977da -> IAT 0x00cee878)",
+      "handler_va": "0x0047a4e0",
+      "observed": 0,
+      "status": "unobserved",
+      "notes": "Same opt_wstr encoding as op 0x3c: passes NULL and consumes 0 bytes if ((wlen * 2 + 2) & 0xffffffff) == 0, else align4(wlen * 2 + 2) bytes of UTF-16LE."
+    },
+    {
+      "op": 63,
+      "op_hex": "0x3f",
+      "name": "VB_LockAndCopy",
+      "size_rule": "fixed:24",
+      "operands": [
+        {
+          "name": "pVertexBuffer",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DVertexBuffer9"
+        },
+        {
+          "name": "OffsetToLock",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "SizeToLock",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Flags",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pSrcData",
+          "type": "guest_ptr",
+          "bytes": 4,
+          "external": "SizeToLock bytes in staging arena (cmd_arena/vbib_arena, alive until Play completes)"
+        }
+      ],
+      "d3d9": "IDirect3DVertexBuffer9::Lock (vtbl+0x2c) + MSVCR90!memcpy (0x00a96bbe -> IAT 0x00cee3b8)",
+      "handler_va": "0x0047a3f0",
+      "observed": 642942,
+      "status": "observed",
+      "notes": "Shares guest handler 0x0047a3f0 with op 0x41 (IB_LockAndCopy). Calls Lock (vtbl+0x2c) and memcpy from pSrcData in the staging arena."
+    },
+    {
+      "op": 64,
+      "op_hex": "0x40",
+      "name": "VB_Unlock",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "pVertexBuffer",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DVertexBuffer9"
+        }
+      ],
+      "d3d9": "IDirect3DVertexBuffer9::Unlock (vtbl+0x30)",
+      "handler_va": "0x0047a440",
+      "observed": 642942,
+      "status": "observed",
+      "notes": "Shares guest handler 0x0047a440 with op 0x42 (IB_Unlock)."
+    },
+    {
+      "op": 65,
+      "op_hex": "0x41",
+      "name": "IB_LockAndCopy",
+      "size_rule": "fixed:24",
+      "operands": [
+        {
+          "name": "pIndexBuffer",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DIndexBuffer9"
+        },
+        {
+          "name": "OffsetToLock",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "SizeToLock",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "Flags",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "pSrcData",
+          "type": "guest_ptr",
+          "bytes": 4,
+          "external": "SizeToLock bytes in staging arena (alive until Play completes)"
+        }
+      ],
+      "d3d9": "IDirect3DIndexBuffer9::Lock (vtbl+0x2c) + MSVCR90!memcpy (0x00a96bbe -> IAT 0x00cee3b8)",
+      "handler_va": "0x0047a3f0",
+      "observed": 38316,
+      "status": "observed",
+      "notes": "Shares guest handler 0x0047a3f0 with op 0x3f (VB_LockAndCopy). Confirmed index buffer via 0x00482a10/0x00482a50 (SetIndices + D3DFMT_INDEX16)."
+    },
+    {
+      "op": 66,
+      "op_hex": "0x42",
+      "name": "IB_Unlock",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "pIndexBuffer",
+          "type": "com_ptr",
+          "bytes": 4,
+          "iface": "IDirect3DIndexBuffer9"
+        }
+      ],
+      "d3d9": "IDirect3DIndexBuffer9::Unlock (vtbl+0x30)",
+      "handler_va": "0x0047a440",
+      "observed": 38316,
+      "status": "observed",
+      "notes": "Shares guest handler 0x0047a440 with op 0x40 (VB_Unlock)."
+    },
+    {
+      "op": 67,
+      "op_hex": "0x43",
+      "name": "Nop4_AllocMarker",
+      "size_rule": "fixed:8",
+      "operands": [
+        {
+          "name": "alloc_bytes",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "None (advances stream cursor by 4 bytes; emitted by 0x00479dc0 in post_cb_stream as arena alloc marker)",
+      "handler_va": "0x0047a330",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 68,
+      "op_hex": "0x44",
+      "name": "Callback1",
+      "size_rule": "fixed:12",
+      "operands": [
+        {
+          "name": "fn_va",
+          "type": "fn_ptr",
+          "bytes": 4
+        },
+        {
+          "name": "arg0",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "None (guest cdecl callback: ((void(*)(uint32_t))fn_va)(arg0))",
+      "handler_va": "0x0047a340",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 69,
+      "op_hex": "0x45",
+      "name": "Callback2",
+      "size_rule": "fixed:16",
+      "operands": [
+        {
+          "name": "fn_va",
+          "type": "fn_ptr",
+          "bytes": 4
+        },
+        {
+          "name": "arg0",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "arg1",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "None (guest cdecl callback: ((void(*)(uint32_t,uint32_t))fn_va)(arg0,arg1))",
+      "handler_va": "0x0047a360",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 70,
+      "op_hex": "0x46",
+      "name": "Callback3",
+      "size_rule": "fixed:20",
+      "operands": [
+        {
+          "name": "fn_va",
+          "type": "fn_ptr",
+          "bytes": 4
+        },
+        {
+          "name": "arg0",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "arg1",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "arg2",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "None (guest cdecl callback: ((void(*)(uint32_t,uint32_t,uint32_t))fn_va)(arg0,arg1,arg2))",
+      "handler_va": "0x0047a380",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 71,
+      "op_hex": "0x47",
+      "name": "Callback4",
+      "size_rule": "fixed:24",
+      "operands": [
+        {
+          "name": "fn_va",
+          "type": "fn_ptr",
+          "bytes": 4
+        },
+        {
+          "name": "arg0",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "arg1",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "arg2",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "arg3",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "None (guest cdecl callback: ((void(*)(uint32_t,uint32_t,uint32_t,uint32_t))fn_va)(arg0,arg1,arg2,arg3))",
+      "handler_va": "0x0047a3b0",
+      "observed": 0,
+      "status": "unobserved"
+    },
+    {
+      "op": 72,
+      "op_hex": "0x48",
+      "name": "Nop8_QueryLink",
+      "size_rule": "fixed:12",
+      "operands": [
+        {
+          "name": "prev_query_stream_offset",
+          "type": "u32",
+          "bytes": 4
+        },
+        {
+          "name": "reserved_zero",
+          "type": "u32",
+          "bytes": 4
+        }
+      ],
+      "d3d9": "None (advances stream cursor by 8 bytes; emitted by 0x0044b7a0 before op 0x3b to link queries for abort cleanup)",
+      "handler_va": "0x0047a3e0",
+      "observed": 0,
+      "status": "unobserved"
+    }
+  ]
+}

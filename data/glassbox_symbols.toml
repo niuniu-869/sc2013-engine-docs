@@ -1,0 +1,1564 @@
+# SimCity (2013) GlassBox Engine Symbol, Struct Offset, Property & Vtable Registry
+#
+# Target PE identity (1:1 VA alignment):
+#   Product:       SimCity (2013) Windows x86 EA App retail 10.3.6.0
+#   ImageBase:     0x00400000
+#   SizeOfImage:   0x00C6E000
+#   TimeDateStamp: 0x69EBFE4D
+#
+# Table sections:
+#   [layout.*]     -- Struct offsets, strides, vtable VAs, and masks in GlassBox core
+#   [entry.*]      -- Key GlassBox simulation / spatial-grid / network function VAs
+#   [vtable.*]     -- C++ vtable VAs for zoning, tools, transport, network, and save classes
+#   [method.*]     -- Virtual method entry VAs for route/path-pool/road-network classes
+#   [projection.*] -- Graphics-side singleton VAs and agent projection struct offsets
+#   [prop.*]       -- DBPF / PROP resource and property ID hashes
+#   [rule.*]       -- GlassBox rule ID hashes
+#   [resource.*]   -- GlassBox resource / economy bin ID hashes
+
+[prop.master_control_instance]
+value = 0xA39164D9
+semantic = "MASTER_CONTROL_INSTANCE"
+subsystem = "core"
+
+[layout.gb_sim_vt]
+value = 0x00D20888
+semantic = "GB_SIM_VT"
+subsystem = "core"
+
+[layout.gb_defmgr_vt]
+value = 0x00D20CA0
+semantic = "GB_DEFMGR_VT"
+subsystem = "core"
+
+[layout.gb_eco_handler_vt]
+value = 0x00D1AF9C
+semantic = "GB_ECO_HANDLER_VT"
+subsystem = "core"
+
+[layout.sim_defmgr]
+value = 0x00000010
+semantic = "SIM_DEFMGR"
+subsystem = "core"
+
+[layout.sim_global_bins]
+value = 0x00000478
+semantic = "SIM_GLOBAL_BINS"
+subsystem = "core"
+
+[layout.sim_maps_begin]
+value = 0x00000544
+semantic = "SIM_MAPS_BEGIN"
+subsystem = "core"
+
+[layout.sim_maps_end]
+value = 0x00000548
+semantic = "SIM_MAPS_END"
+subsystem = "core"
+
+[layout.map_record_stride]
+value = 0x000001E0
+semantic = "MAP_RECORD_STRIDE"
+subsystem = "core"
+
+[layout.map_capacity]
+value = 0x00000004
+semantic = "MAP_CAPACITY"
+subsystem = "core"
+
+[layout.map_width]
+value = 0x00000008
+semantic = "MAP_WIDTH"
+subsystem = "core"
+
+[layout.map_height]
+value = 0x0000000C
+semantic = "MAP_HEIGHT"
+subsystem = "core"
+
+[layout.map_cells_va]
+value = 0x00000010
+semantic = "MAP_CELLS_VA"
+subsystem = "core"
+
+[layout.map_delta]
+value = 0x00000020
+semantic = "MAP_DELTA"
+subsystem = "core"
+
+[layout.map_count]
+value = 0x00000028
+semantic = "MAP_COUNT"
+subsystem = "core"
+
+[layout.map_enabled]
+value = 0x000001D8
+semantic = "MAP_ENABLED"
+subsystem = "core"
+
+[layout.sim_units_base]
+value = 0x00000554
+semantic = "SIM_UNITS_BASE"
+subsystem = "core"
+
+[layout.sim_units_end]
+value = 0x00000558
+semantic = "SIM_UNITS_END"
+subsystem = "core"
+
+[layout.unit_record_stride]
+value = 0x00000380
+semantic = "UNIT_RECORD_STRIDE"
+subsystem = "core"
+
+[layout.sim_unit_gens]
+value = 0x00000574
+semantic = "SIM_UNIT_GENS"
+subsystem = "core"
+
+[layout.sim_slot_tag_begin]
+value = 0x0000165C
+semantic = "SIM_SLOT_TAG_BEGIN"
+subsystem = "core"
+
+[layout.sim_slot_tag_end]
+value = 0x00001660
+semantic = "SIM_SLOT_TAG_END"
+subsystem = "core"
+
+[layout.sim_tick]
+value = 0x000017A0
+semantic = "SIM_TICK"
+subsystem = "core"
+
+[layout.sim_rng]
+value = 0x000017AC
+semantic = "SIM_RNG"
+subsystem = "core"
+
+[layout.sim_unit_q_begin]
+value = 0x000017C8
+semantic = "SIM_UNIT_Q_BEGIN"
+subsystem = "core"
+
+[layout.sim_unit_q_end]
+value = 0x000017CC
+semantic = "SIM_UNIT_Q_END"
+subsystem = "core"
+
+[layout.sim_unit_q_cursor]
+value = 0x000017D8
+semantic = "SIM_UNIT_Q_CURSOR"
+subsystem = "core"
+
+[layout.sim_cur_unit]
+value = 0x00001838
+semantic = "SIM_CUR_UNIT"
+subsystem = "core"
+
+[layout.sim_swarm_q_begin]
+value = 0x000017EC
+semantic = "SIM_SWARM_Q_BEGIN"
+subsystem = "core"
+
+[layout.sim_swarm_q_end]
+value = 0x000017F0
+semantic = "SIM_SWARM_Q_END"
+subsystem = "core"
+
+[layout.sim_swarm_q_cursor]
+value = 0x000017FC
+semantic = "SIM_SWARM_Q_CURSOR"
+subsystem = "core"
+
+[layout.sim_swarm_chain_a_begin]
+value = 0x0000185C
+semantic = "SIM_SWARM_CHAIN_A_BEGIN"
+subsystem = "core"
+
+[layout.sim_swarm_chain_a_end]
+value = 0x00001860
+semantic = "SIM_SWARM_CHAIN_A_END"
+subsystem = "core"
+
+[layout.sim_swarm_chain_b_begin]
+value = 0x0000186C
+semantic = "SIM_SWARM_CHAIN_B_BEGIN"
+subsystem = "core"
+
+[layout.sim_swarm_chain_b_end]
+value = 0x00001870
+semantic = "SIM_SWARM_CHAIN_B_END"
+subsystem = "core"
+
+[layout.unit_active_flag]
+value = 0x00000066
+semantic = "UNIT_ACTIVE_FLAG"
+subsystem = "core"
+
+[layout.unit_rule_keys]
+value = 0x000001CC
+semantic = "UNIT_RULE_KEYS"
+subsystem = "core"
+
+[layout.unit_rule_state]
+value = 0x000001DC
+semantic = "UNIT_RULE_STATE"
+subsystem = "core"
+
+[layout.unit_bins_begin]
+value = 0x00000210
+semantic = "UNIT_BINS_BEGIN"
+subsystem = "core"
+
+[layout.unit_bins_end]
+value = 0x00000214
+semantic = "UNIT_BINS_END"
+subsystem = "core"
+
+[layout.unit_deferred_agent]
+value = 0x00000358
+semantic = "UNIT_DEFERRED_AGENT"
+subsystem = "core"
+
+[layout.defmgr_pkgs]
+value = 0x0000005C
+semantic = "DEFMGR_PKGS"
+subsystem = "core"
+
+[layout.defmgr_res_vec_begin]
+value = 0x00000090
+semantic = "DEFMGR_RES_VEC_BEGIN"
+subsystem = "core"
+
+[layout.defmgr_res_vec_end]
+value = 0x00000094
+semantic = "DEFMGR_RES_VEC_END"
+subsystem = "core"
+
+[layout.defmgr_res_ready]
+value = 0x000000A0
+semantic = "DEFMGR_RES_READY"
+subsystem = "core"
+
+[layout.defmgr_map_vec_begin]
+value = 0x00000154
+semantic = "DEFMGR_MAP_VEC_BEGIN"
+subsystem = "core"
+
+[layout.defmgr_map_vec_end]
+value = 0x00000158
+semantic = "DEFMGR_MAP_VEC_END"
+subsystem = "core"
+
+[layout.defmgr_map_ready]
+value = 0x00000164
+semantic = "DEFMGR_MAP_READY"
+subsystem = "core"
+
+[layout.pkg_blob_base]
+value = 0x00000004
+semantic = "PKG_BLOB_BASE"
+subsystem = "core"
+
+[layout.pkg_unit_deque_cur]
+value = 0x00000020
+semantic = "PKG_UNIT_DEQUE_CUR"
+subsystem = "core"
+
+[layout.pkg_unit_deque_beg]
+value = 0x00000024
+semantic = "PKG_UNIT_DEQUE_BEG"
+subsystem = "core"
+
+[layout.pkg_unit_deque_arr]
+value = 0x0000002C
+semantic = "PKG_UNIT_DEQUE_ARR"
+subsystem = "core"
+
+[layout.unit_rule_def_stride]
+value = 0x0000009C
+semantic = "UNIT_RULE_DEF_STRIDE"
+subsystem = "core"
+
+[layout.pkg_map_rule_defs]
+value = 0x00000044
+semantic = "PKG_MAP_RULE_DEFS"
+subsystem = "core"
+
+[layout.map_rule_def_stride]
+value = 0x00000048
+semantic = "MAP_RULE_DEF_STRIDE"
+subsystem = "core"
+
+[layout.sim_unit_cost]
+value = 0x000017BC
+semantic = "SIM_UNIT_COST"
+subsystem = "core"
+
+[layout.sim_unit_q_cap]
+value = 0x000017D0
+semantic = "SIM_UNIT_Q_CAP"
+subsystem = "core"
+
+[layout.sim_journal_tick]
+value = 0x00001904
+semantic = "SIM_JOURNAL_TICK"
+subsystem = "core"
+
+[layout.sim_journal_unit]
+value = 0x00001908
+semantic = "SIM_JOURNAL_UNIT"
+subsystem = "core"
+
+[layout.sim_chain_begin]
+value = 0x00001828
+semantic = "SIM_CHAIN_BEGIN"
+subsystem = "core"
+
+[layout.sim_chain_end]
+value = 0x0000182C
+semantic = "SIM_CHAIN_END"
+subsystem = "core"
+
+[layout.sim_chain_cap]
+value = 0x00001830
+semantic = "SIM_CHAIN_CAP"
+subsystem = "core"
+
+[layout.sim_listeners_begin]
+value = 0x00000134
+semantic = "SIM_LISTENERS_BEGIN"
+subsystem = "core"
+
+[layout.sim_listeners_end]
+value = 0x00000138
+semantic = "SIM_LISTENERS_END"
+subsystem = "core"
+
+[layout.sim_observers_begin]
+value = 0x00000144
+semantic = "SIM_OBSERVERS_BEGIN"
+subsystem = "core"
+
+[layout.sim_observers_end]
+value = 0x00000148
+semantic = "SIM_OBSERVERS_END"
+subsystem = "core"
+
+[layout.sim_clock_begin]
+value = 0x000018D4
+semantic = "SIM_CLOCK_BEGIN"
+subsystem = "core"
+
+[layout.sim_clock_end]
+value = 0x000018D8
+semantic = "SIM_CLOCK_END"
+subsystem = "core"
+
+[layout.sim_clock_rates]
+value = 0x000018B4
+semantic = "SIM_CLOCK_RATES"
+subsystem = "core"
+
+[layout.sim_clock_initial]
+value = 0x000018C4
+semantic = "SIM_CLOCK_INITIAL"
+subsystem = "core"
+
+[layout.sim_clock_whole]
+value = 0x000018E4
+semantic = "SIM_CLOCK_WHOLE"
+subsystem = "core"
+
+[layout.sim_swarm_log]
+value = 0x0000191C
+semantic = "SIM_SWARM_LOG"
+subsystem = "core"
+
+[layout.unit_rule_keys_end]
+value = 0x000001D0
+semantic = "UNIT_RULE_KEYS_END"
+subsystem = "core"
+
+[layout.unit_rule_keys_cap]
+value = 0x000001D4
+semantic = "UNIT_RULE_KEYS_CAP"
+subsystem = "core"
+
+[layout.unit_local_bins]
+value = 0x00000200
+semantic = "UNIT_LOCAL_BINS"
+subsystem = "core"
+
+[layout.sim_shared_bins]
+value = 0x00000530
+semantic = "SIM_SHARED_BINS"
+subsystem = "core"
+
+[layout.unit_rule_count]
+value = 0x0000035C
+semantic = "UNIT_RULE_COUNT"
+subsystem = "core"
+
+[layout.buckets_begin]
+value = 0x00000080
+semantic = "BUCKETS_BEGIN"
+subsystem = "core"
+
+[layout.buckets_end]
+value = 0x00000084
+semantic = "BUCKETS_END"
+subsystem = "core"
+
+[layout.map_rule_keys]
+value = 0x00000030
+semantic = "MAP_RULE_KEYS"
+subsystem = "core"
+
+[layout.map_rule_ops]
+value = 0x00000064
+semantic = "MAP_RULE_OPS"
+subsystem = "core"
+
+[layout.map_op_stride]
+value = 0x0000002C
+semantic = "MAP_OP_STRIDE"
+subsystem = "core"
+
+[layout.route_intersections]
+value = 0x00FE1408
+semantic = "ROUTE_INTERSECTIONS"
+subsystem = "core"
+
+[layout.net_heads]
+value = 0x00000130
+semantic = "NET_HEADS"
+subsystem = "core"
+
+[layout.net_edges]
+value = 0x0000007C
+semantic = "NET_EDGES"
+subsystem = "core"
+
+[layout.net_segments]
+value = 0x000000C0
+semantic = "NET_SEGMENTS"
+subsystem = "core"
+
+[layout.net_segments_end]
+value = 0x000000C4
+semantic = "NET_SEGMENTS_END"
+subsystem = "core"
+
+[layout.net_layers]
+value = 0x000000D0
+semantic = "NET_LAYERS"
+subsystem = "core"
+
+[layout.net_lengths]
+value = 0x00000090
+semantic = "NET_LENGTHS"
+subsystem = "core"
+
+[layout.route_flags]
+value = 0x000000EC
+semantic = "ROUTE_FLAGS"
+subsystem = "core"
+
+[layout.route_direction]
+value = 0x00000100
+semantic = "ROUTE_DIRECTION"
+subsystem = "core"
+
+[layout.route_open]
+value = 0x000000AC
+semantic = "ROUTE_OPEN"
+subsystem = "core"
+
+[layout.route_mask]
+value = 0x00000038
+semantic = "ROUTE_MASK"
+subsystem = "core"
+
+[layout.route_costs]
+value = 0x000000CC
+semantic = "ROUTE_COSTS"
+subsystem = "core"
+
+[layout.route_mode]
+value = 0x00000104
+semantic = "ROUTE_MODE"
+subsystem = "core"
+
+[layout.guest_high]
+value = 0xFFFF0000
+semantic = "GUEST_HIGH"
+subsystem = "core"
+
+[layout.local_vector]
+value = 0xFFFEFFFC
+semantic = "LOCAL_VECTOR"
+subsystem = "core"
+
+[layout.local_unsupported_mask]
+value = 0x7FF841E0
+semantic = "LOCAL_UNSUPPORTED_MASK"
+subsystem = "core"
+
+[layout.followup_flags]
+value = 0x86000000
+semantic = "FOLLOWUP_FLAGS"
+subsystem = "core"
+
+[layout.deque_reciprocal]
+value = 0xD20D20D3
+semantic = "DEQUE_RECIPROCAL"
+subsystem = "core"
+
+[entry.unit_rule]
+value = 0x005F8010
+semantic = "UnitRule"
+subsystem = "bins"
+
+[entry.resource_lookup]
+value = 0x005F8060
+semantic = "ResourceLookup"
+subsystem = "bins"
+
+[entry.definition_lookup]
+value = 0x005F80B0
+semantic = "DefinitionLookup"
+subsystem = "bins"
+
+[entry.find_bin]
+value = 0x0058EC70
+semantic = "FindBin"
+subsystem = "bins"
+
+[entry.can_run]
+value = 0x00606FE0
+semantic = "CanRun"
+subsystem = "bins"
+
+[entry.patch_bins]
+value = 0x006070C0
+semantic = "PatchBins"
+subsystem = "bins"
+
+[entry.apply_bins]
+value = 0x006071F0
+semantic = "ApplyBins"
+subsystem = "bins"
+
+[entry.route_potential_query]
+value = 0x0089F020
+semantic = "RoutePotentialQuery"
+subsystem = "network-path"
+
+[entry.route_potential]
+value = 0x0089F0D0
+semantic = "RoutePotential"
+subsystem = "network-path"
+
+[entry.congestion_tier]
+value = 0x00721160
+semantic = "CongestionTier"
+subsystem = "network-path"
+
+[entry.route_store]
+value = 0x0089F265
+semantic = "RouteStore"
+subsystem = "network-path"
+
+[entry.full_grid_pass]
+value = 0x00614210
+semantic = "FullGridPass"
+subsystem = "spatial-grid"
+
+[entry.sub_region_pass]
+value = 0x00614330
+semantic = "SubRegionPass"
+subsystem = "spatial-grid"
+
+[entry.checkerboard_diffusion]
+value = 0x006145A0
+semantic = "CheckerboardDiffusion"
+subsystem = "spatial-grid"
+
+[entry.slope_diffusion]
+value = 0x006157C0
+semantic = "SlopeDiffusion"
+subsystem = "spatial-grid"
+
+[entry.count_spans]
+value = 0x006163A0
+semantic = "CountSpans"
+subsystem = "spatial-grid"
+
+[entry.sum_span_lengths]
+value = 0x00603450
+semantic = "SumSpanLengths"
+subsystem = "spatial-grid"
+
+[entry.evaluate_scaled]
+value = 0x006167A0
+semantic = "EvaluateScaled"
+subsystem = "spatial-grid"
+
+[entry.apply_scaled]
+value = 0x006169D0
+semantic = "ApplyScaled"
+subsystem = "spatial-grid"
+
+[entry.apply_unscaled]
+value = 0x00616530
+semantic = "ApplyUnscaled"
+subsystem = "spatial-grid"
+
+[entry.swarm_prelog]
+value = 0x005D5670
+semantic = "SwarmPrelog"
+subsystem = "spatial-grid"
+
+[entry.swarm_vector]
+value = 0x005D5940
+semantic = "SwarmVector"
+subsystem = "spatial-grid"
+
+[entry.complex_task]
+value = 0x006183F0
+semantic = "ComplexTask"
+subsystem = "spatial-grid"
+
+[entry.drain_queue]
+value = 0x005DB1A0
+semantic = "DrainQueue"
+subsystem = "spatial-grid"
+
+[entry.swarm_slice]
+value = 0x005DD290
+semantic = "SwarmSlice"
+subsystem = "spatial-grid"
+
+[entry.replay_tick]
+value = 0x005DEA90
+semantic = "ReplayTick"
+subsystem = "scheduler"
+
+[entry.schedule_unit]
+value = 0x005D9F70
+semantic = "ScheduleUnit"
+subsystem = "scheduler"
+
+[entry.run_queue]
+value = 0x005E0650
+semantic = "RunQueue"
+subsystem = "scheduler"
+
+[entry.graphics_update]
+value = 0x0068C1D0
+semantic = "GraphicsUpdate"
+subsystem = "guest-layout"
+
+[entry.update_agents]
+value = 0x007EFAE0
+semantic = "UpdateAgents"
+subsystem = "guest-layout"
+
+[entry.create_unit]
+value = 0x00689B00
+semantic = "CreateUnit"
+subsystem = "guest-layout"
+
+[entry.change_unit]
+value = 0x00684980
+semantic = "ChangeUnit"
+subsystem = "guest-layout"
+
+[entry.destroy_unit]
+value = 0x006832D0
+semantic = "DestroyUnit"
+subsystem = "guest-layout"
+
+[rule.hq_midnight_revenue_rollover_metals]
+value = 0xFC73FCE1
+semantic = "HqMidnightRevenueRolloverMetals"
+subsystem = "rule-vm"
+
+[rule.hq_midnight_revenue_rollover_electronics]
+value = 0xCC90E031
+semantic = "HqMidnightRevenueRolloverElectronics"
+subsystem = "rule-vm"
+
+[rule.hq_midnight_revenue_rollover_oil]
+value = 0xB536BEC1
+semantic = "HqMidnightRevenueRolloverOil"
+subsystem = "rule-vm"
+
+[rule.visitor_or_homeless_check]
+value = 0x142A1279
+semantic = "VisitorOrHomelessCheck"
+subsystem = "services-econ"
+
+[rule.omega_broken_drone]
+value = 0x0E0F3D00
+semantic = "OmegaBrokenDrone"
+subsystem = "services-econ"
+
+[rule.incinerator_recognition]
+value = 0xCCD57ECC
+semantic = "IncineratorRecognition"
+subsystem = "services-econ"
+
+[rule.recyclables_overflow]
+value = 0x8D3D54E4
+semantic = "RecyclablesOverflow"
+subsystem = "services-econ"
+
+[rule.import_debit]
+value = 0x1204F71E
+semantic = "ImportDebit"
+subsystem = "services-econ"
+
+[rule.solar_animation]
+value = 0xD0B75888
+semantic = "SolarAnimation"
+subsystem = "sim-profile"
+
+[rule.solar_offset]
+value = 0xC5431723
+semantic = "SolarOffset"
+subsystem = "sim-profile"
+
+[rule.solar_set]
+value = 0xEEA0B9D6
+semantic = "SolarSet"
+subsystem = "sim-profile"
+
+[rule.solar_fail_decrement]
+value = 0x4E979111
+semantic = "SolarFailDecrement"
+subsystem = "sim-profile"
+
+[rule.solar_sunrise]
+value = 0xE074F92F
+semantic = "SolarSunrise"
+subsystem = "sim-profile"
+
+[resource.control_net]
+value = 0x28EF1DF5
+semantic = "ControlNet"
+subsystem = "services-econ"
+
+[resource.hq_expenses_display_metals]
+value = 0x6E3FB439
+semantic = "HqExpensesDisplayMetals"
+subsystem = "rule-vm"
+
+[resource.hq_expenses_display_electronics]
+value = 0xC03DE019
+semantic = "HqExpensesDisplayElectronics"
+subsystem = "rule-vm"
+
+[resource.hq_expenses_display_oil]
+value = 0x03B560E1
+semantic = "HqExpensesDisplayOil"
+subsystem = "rule-vm"
+
+[resource.hq_last_month_expenses_metals]
+value = 0x04D17BD7
+semantic = "HqLastMonthExpensesMetals"
+subsystem = "rule-vm"
+
+[resource.hq_export_revenue_metals]
+value = 0x87A16F94
+semantic = "HqExportRevenueMetals"
+subsystem = "rule-vm"
+
+[prop.prop_type]
+value = 0x00B1B104
+semantic = "PropType"
+subsystem = "prop-dbpf"
+
+[prop.parent_property]
+value = 0x00B2CCCB
+semantic = "ParentProperty"
+subsystem = "prop-dbpf"
+
+[prop.rule_weight]
+value = 0x07E0AC04
+semantic = "RuleWeight"
+subsystem = "prop-dbpf"
+
+[prop.compiled_rule_type]
+value = 0x08068AEB
+semantic = "CompiledRuleType"
+subsystem = "prop-dbpf"
+
+[prop.menu]
+value = 0x09878A01
+semantic = "Menu"
+subsystem = "prop-dbpf"
+
+[prop.menu_alt]
+value = 0x48E1EB00
+semantic = "MenuAlt"
+subsystem = "prop-dbpf"
+
+[prop.drawbins]
+value = 0x40A0A152
+semantic = "Drawbins"
+subsystem = "prop-dbpf"
+
+[prop.models]
+value = 0x40E1C000
+semantic = "Models"
+subsystem = "prop-dbpf"
+
+[prop.models_alt]
+value = 0x48E1C000
+semantic = "ModelsAlt"
+subsystem = "prop-dbpf"
+
+[prop.models_extra]
+value = 0x61F0C000
+semantic = "ModelsExtra"
+subsystem = "prop-dbpf"
+
+[prop.units]
+value = 0x48E0C000
+semantic = "Units"
+subsystem = "prop-dbpf"
+
+[vtable.zoning_game]
+value = 0x00D25F2C
+semantic = "ZoningGame"
+subsystem = "services-econ"
+
+[vtable.lot_based_zone_handler]
+value = 0x00D2A1A8
+semantic = "LotBasedZoneHandler"
+subsystem = "services-econ"
+
+[vtable.meta_lot]
+value = 0x00D2B550
+semantic = "MetaLot"
+subsystem = "services-econ"
+
+[vtable.construction_site]
+value = 0x00D2DAA8
+semantic = "ConstructionSite"
+subsystem = "services-econ"
+
+[vtable.tool]
+value = 0x00D29264
+semantic = "Tool"
+subsystem = "services-econ"
+
+[vtable.tool_plop]
+value = 0x00D29354
+semantic = "ToolPlop"
+subsystem = "services-econ"
+
+[vtable.tool_path_placer]
+value = 0x00D29E2C
+semantic = "ToolPathPlacer"
+subsystem = "services-econ"
+
+[vtable.tool_region]
+value = 0x00D2E624
+semantic = "ToolRegion"
+subsystem = "services-econ"
+
+[vtable.tool_meta_lot_zone]
+value = 0x00D29FD4
+semantic = "ToolMetaLotZone"
+subsystem = "services-econ"
+
+[vtable.tool_bulldozer]
+value = 0x00D2EAAC
+semantic = "ToolBulldozer"
+subsystem = "services-econ"
+
+[vtable.tool_add_tower_level]
+value = 0x00D2956C
+semantic = "ToolAddTowerLevel"
+subsystem = "services-econ"
+
+[vtable.tool_skybridge]
+value = 0x00D2994C
+semantic = "ToolSkybridge"
+subsystem = "services-econ"
+
+[vtable.tool_disaster_plop]
+value = 0x00D29BB4
+semantic = "ToolDisasterPlop"
+subsystem = "services-econ"
+
+[vtable.transport_base_vtable]
+value = 0x00D2CC9C
+semantic = "TransportBaseVtable"
+subsystem = "agent-dispatch"
+
+[vtable.transport_shared_vtable]
+value = 0x00DA6914
+semantic = "TransportSharedVtable"
+subsystem = "agent-dispatch"
+
+[vtable.transport_vehicle]
+value = 0x00D26B84
+semantic = "TransportVehicle"
+subsystem = "agent-dispatch"
+
+[vtable.transport_pedestrian]
+value = 0x00D26DB4
+semantic = "TransportPedestrian"
+subsystem = "agent-dispatch"
+
+[vtable.transport_rail]
+value = 0x00D269E4
+semantic = "TransportRail"
+subsystem = "agent-dispatch"
+
+[vtable.transport_radial]
+value = 0x00D26F84
+semantic = "TransportRadial"
+subsystem = "agent-dispatch"
+
+[vtable.transport_signal]
+value = 0x00D2705C
+semantic = "TransportSignal"
+subsystem = "agent-dispatch"
+
+[vtable.transport_helicopter]
+value = 0x00D271A4
+semantic = "TransportHelicopter"
+subsystem = "agent-dispatch"
+
+[vtable.transport_pipe]
+value = 0x00D27324
+semantic = "TransportPipe"
+subsystem = "agent-dispatch"
+
+[vtable.transport_airplane]
+value = 0x00D27434
+semantic = "TransportAirplane"
+subsystem = "agent-dispatch"
+
+[vtable.transport_traffic]
+value = 0x00D2B37C
+semantic = "TransportTraffic"
+subsystem = "agent-dispatch"
+
+[vtable.path_route_info_vtable]
+value = 0x00D25044
+semantic = "PathRouteInfoVtable"
+subsystem = "network-path"
+
+[vtable.path_pool_vtable]
+value = 0x00D269A4
+semantic = "PathPoolVtable"
+subsystem = "network-path"
+
+[vtable.vehicle_path_pool_vtable]
+value = 0x00D26B3C
+semantic = "VehiclePathPoolVtable"
+subsystem = "network-path"
+
+[vtable.graphics_path_network_vtable]
+value = 0x00D2A90C
+semantic = "GraphicsPathNetworkVtable"
+subsystem = "network-path"
+
+[vtable.graphics_path_network_secondary]
+value = 0x00D2A8F8
+semantic = "GraphicsPathNetworkSecondary"
+subsystem = "network-path"
+
+[vtable.delta_manager]
+value = 0x00D1FDC4
+semantic = "DeltaManager"
+subsystem = "region-save"
+
+[vtable.delta_chunk]
+value = 0x00D2003C
+semantic = "DeltaChunk"
+subsystem = "region-save"
+
+[vtable.delta_stream]
+value = 0x00D2009C
+semantic = "DeltaStream"
+subsystem = "region-save"
+
+[vtable.local_save_manager_sc]
+value = 0x00D27D34
+semantic = "LocalSaveManagerSc"
+subsystem = "region-save"
+
+[vtable.local_save_manager_gb]
+value = 0x00DA6174
+semantic = "LocalSaveManagerGb"
+subsystem = "region-save"
+
+[vtable.region_game_handler]
+value = 0x00D21CFC
+semantic = "RegionGameHandler"
+subsystem = "region-save"
+
+[projection.game_ui]
+value = 0x00FE13BC
+semantic = "GAME_UI"
+subsystem = "guest-layout"
+
+[projection.graphics_game]
+value = 0x00FE13F0
+semantic = "GRAPHICS_GAME"
+subsystem = "guest-layout"
+
+[projection.graphics_zone]
+value = 0x00FE1404
+semantic = "GRAPHICS_ZONE"
+subsystem = "guest-layout"
+
+[projection.gg_sim]
+value = 0x0000000C
+semantic = "GG_SIM"
+subsystem = "guest-layout"
+
+[projection.gg_descriptors]
+value = 0x00000054
+semantic = "GG_DESCRIPTORS"
+subsystem = "guest-layout"
+
+[projection.gg_agent_states]
+value = 0x00000164
+semantic = "GG_AGENT_STATES"
+subsystem = "guest-layout"
+
+[projection.descriptor_stride]
+value = 0x00000260
+semantic = "DESCRIPTOR_STRIDE"
+subsystem = "guest-layout"
+
+[projection.agent_state_stride]
+value = 0x00000028
+semantic = "AGENT_STATE_STRIDE"
+subsystem = "guest-layout"
+
+[method.path_route_info_methods_0]
+value = 0x00C2D150
+semantic = "PATH_ROUTE_INFO_METHODS[0]"
+subsystem = "network-path"
+
+[method.path_route_info_methods_1]
+value = 0x00C2D0B0
+semantic = "PATH_ROUTE_INFO_METHODS[1]"
+subsystem = "network-path"
+
+[method.path_route_info_methods_2]
+value = 0x00C2C370
+semantic = "PATH_ROUTE_INFO_METHODS[2]"
+subsystem = "network-path"
+
+[method.path_route_info_methods_3]
+value = 0x00C2C690
+semantic = "PATH_ROUTE_INFO_METHODS[3]"
+subsystem = "network-path"
+
+[method.path_route_info_methods_4]
+value = 0x00C2C440
+semantic = "PATH_ROUTE_INFO_METHODS[4]"
+subsystem = "network-path"
+
+[method.path_route_info_methods_5]
+value = 0x00C2C760
+semantic = "PATH_ROUTE_INFO_METHODS[5]"
+subsystem = "network-path"
+
+[method.path_route_info_methods_6]
+value = 0x00C2C980
+semantic = "PATH_ROUTE_INFO_METHODS[6]"
+subsystem = "network-path"
+
+[method.path_route_info_methods_7]
+value = 0x00C2CC10
+semantic = "PATH_ROUTE_INFO_METHODS[7]"
+subsystem = "network-path"
+
+[method.path_route_info_methods_8]
+value = 0x00C2D3C0
+semantic = "PATH_ROUTE_INFO_METHODS[8]"
+subsystem = "network-path"
+
+[method.path_route_info_methods_9]
+value = 0x00C2D1E0
+semantic = "PATH_ROUTE_INFO_METHODS[9]"
+subsystem = "network-path"
+
+[method.path_route_info_methods_10]
+value = 0x00C2C330
+semantic = "PATH_ROUTE_INFO_METHODS[10]"
+subsystem = "network-path"
+
+[method.path_route_info_methods_11]
+value = 0x00C2D360
+semantic = "PATH_ROUTE_INFO_METHODS[11]"
+subsystem = "network-path"
+
+[method.vehicle_path_pool_methods_0]
+value = 0x00C2D150
+semantic = "VEHICLE_PATH_POOL_METHODS[0]"
+subsystem = "network-path"
+
+[method.vehicle_path_pool_methods_1]
+value = 0x00C2D0B0
+semantic = "VEHICLE_PATH_POOL_METHODS[1]"
+subsystem = "network-path"
+
+[method.vehicle_path_pool_methods_2]
+value = 0x0089F530
+semantic = "VEHICLE_PATH_POOL_METHODS[2]"
+subsystem = "network-path"
+
+[method.vehicle_path_pool_methods_3]
+value = 0x0089F690
+semantic = "VEHICLE_PATH_POOL_METHODS[3]"
+subsystem = "network-path"
+
+[method.vehicle_path_pool_methods_4]
+value = 0x00C2C440
+semantic = "VEHICLE_PATH_POOL_METHODS[4]"
+subsystem = "network-path"
+
+[method.vehicle_path_pool_methods_5]
+value = 0x0089F3B0
+semantic = "VEHICLE_PATH_POOL_METHODS[5]"
+subsystem = "network-path"
+
+[method.vehicle_path_pool_methods_6]
+value = 0x0089EED0
+semantic = "VEHICLE_PATH_POOL_METHODS[6]"
+subsystem = "network-path"
+
+[method.vehicle_path_pool_methods_7]
+value = 0x0089EF80
+semantic = "VEHICLE_PATH_POOL_METHODS[7]"
+subsystem = "network-path"
+
+[method.vehicle_path_pool_methods_8]
+value = 0x008A0060
+semantic = "VEHICLE_PATH_POOL_METHODS[8]"
+subsystem = "network-path"
+
+[method.vehicle_path_pool_methods_9]
+value = 0x0089FD10
+semantic = "VEHICLE_PATH_POOL_METHODS[9]"
+subsystem = "network-path"
+
+[method.vehicle_path_pool_methods_10]
+value = 0x00A6BD20
+semantic = "VEHICLE_PATH_POOL_METHODS[10]"
+subsystem = "network-path"
+
+[method.vehicle_path_pool_methods_11]
+value = 0x00A6BD20
+semantic = "VEHICLE_PATH_POOL_METHODS[11]"
+subsystem = "network-path"
+
+[method.graphics_path_network_methods_0]
+value = 0x0080A610
+semantic = "GRAPHICS_PATH_NETWORK_METHODS[0]"
+subsystem = "network-path"
+
+[method.graphics_path_network_methods_1]
+value = 0x00512E70
+semantic = "GRAPHICS_PATH_NETWORK_METHODS[1]"
+subsystem = "network-path"
+
+[method.graphics_path_network_secondary_methods_0]
+value = 0x0044DB30
+semantic = "GRAPHICS_PATH_NETWORK_SECONDARY_METHODS[0]"
+subsystem = "network-path"
+
+[method.graphics_path_network_secondary_methods_1]
+value = 0x0044DB30
+semantic = "GRAPHICS_PATH_NETWORK_SECONDARY_METHODS[1]"
+subsystem = "network-path"
+
+[method.graphics_path_network_secondary_methods_2]
+value = 0x0080A510
+semantic = "GRAPHICS_PATH_NETWORK_SECONDARY_METHODS[2]"
+subsystem = "network-path"
+
+[method.graphics_path_network_secondary_methods_3]
+value = 0x007FC2D0
+semantic = "GRAPHICS_PATH_NETWORK_SECONDARY_METHODS[3]"
+subsystem = "network-path"
+
+[layout.map_cells_end]
+value = 0x00000014
+semantic = "MAP_CELLS_END"
+subsystem = "core"
+
+[layout.map_op_phase]
+value = 0x0000001C
+semantic = "MAP_OP_PHASE"
+subsystem = "core"
+
+[layout.map_op_counter]
+value = 0x00000020
+semantic = "MAP_OP_COUNTER"
+subsystem = "core"
+
+[layout.map_rule_flags]
+value = 0x00000004
+semantic = "MAP_RULE_FLAGS"
+subsystem = "core"
+
+[layout.map_rule_triples]
+value = 0x0000000C
+semantic = "MAP_RULE_TRIPLES"
+subsystem = "core"
+
+[layout.map_rule_triple_count]
+value = 0x00000010
+semantic = "MAP_RULE_TRIPLE_COUNT"
+subsystem = "core"
+
+[layout.map_rule_patches]
+value = 0x00000014
+semantic = "MAP_RULE_PATCHES"
+subsystem = "core"
+
+[layout.map_rule_patch_count]
+value = 0x00000018
+semantic = "MAP_RULE_PATCH_COUNT"
+subsystem = "core"
+
+[layout.map_rule_threshold]
+value = 0x0000001C
+semantic = "MAP_RULE_THRESHOLD"
+subsystem = "core"
+
+[layout.map_rule_max_transfer]
+value = 0x00000020
+semantic = "MAP_RULE_MAX_TRANSFER"
+subsystem = "core"
+
+[layout.map_rule_observer]
+value = 0x00000024
+semantic = "MAP_RULE_OBSERVER"
+subsystem = "core"
+
+[layout.map_rule_bias]
+value = 0x00000028
+semantic = "MAP_RULE_BIAS"
+subsystem = "core"
+
+[layout.map_rule_iterations]
+value = 0x0000003C
+semantic = "MAP_RULE_ITERATIONS"
+subsystem = "core"
+
+[layout.map_rule_limit]
+value = 0x00000040
+semantic = "MAP_RULE_LIMIT"
+subsystem = "core"
+
+[layout.map_rule_followup]
+value = 0x00000044
+semantic = "MAP_RULE_FOLLOWUP"
+subsystem = "core"
+
+[layout.unit_primary]
+value = 0x00000004
+semantic = "UNIT_PRIMARY"
+subsystem = "core"
+
+[layout.unit_transform]
+value = 0x00000024
+semantic = "UNIT_TRANSFORM"
+subsystem = "core"
+
+[layout.unit_transform_dirty]
+value = 0x0000005C
+semantic = "UNIT_TRANSFORM_DIRTY"
+subsystem = "core"
+
+[layout.unit_transform_tick]
+value = 0x00000060
+semantic = "UNIT_TRANSFORM_TICK"
+subsystem = "core"
+
+[layout.state_shared]
+value = 0x00000020
+semantic = "STATE_SHARED"
+subsystem = "core"
+
+[layout.state_clear]
+value = 0x00000010
+semantic = "STATE_CLEAR"
+subsystem = "core"
+
+[layout.state_set]
+value = 0x00000018
+semantic = "STATE_SET"
+subsystem = "core"
+
+[layout.expr_terms]
+value = 0x00000018
+semantic = "EXPR_TERMS"
+subsystem = "core"
+
+[layout.expr_min]
+value = 0x00000030
+semantic = "EXPR_MIN"
+subsystem = "core"
+
+[layout.expr_max]
+value = 0x00000040
+semantic = "EXPR_MAX"
+subsystem = "core"
+
+[layout.bin_amount]
+value = 0x00000004
+semantic = "BIN_AMOUNT"
+subsystem = "core"
+
+[layout.bin_capacity]
+value = 0x00000008
+semantic = "BIN_CAPACITY"
+subsystem = "core"
+
+[layout.triple_input]
+value = 0x00000004
+semantic = "TRIPLE_INPUT"
+subsystem = "core"
+
+[layout.triple_output]
+value = 0x00000008
+semantic = "TRIPLE_OUTPUT"
+subsystem = "core"
+
+[layout.net_edge_stride]
+value = 0x0000001C
+semantic = "NET_EDGE_STRIDE"
+subsystem = "core"
+
+[layout.net_edge_next]
+value = 0x00000010
+semantic = "NET_EDGE_NEXT"
+subsystem = "core"
+
+[layout.net_edge_index]
+value = 0x00000018
+semantic = "NET_EDGE_INDEX"
+subsystem = "core"
+
+[layout.net_tree_root]
+value = 0x00000030
+semantic = "NET_TREE_ROOT"
+subsystem = "core"
+
+[layout.net_tree_key]
+value = 0x00000010
+semantic = "NET_TREE_KEY"
+subsystem = "core"
+
+[layout.route_network]
+value = 0x00000004
+semantic = "ROUTE_NETWORK"
+subsystem = "core"
+
+[layout.route_penalties]
+value = 0x00000008
+semantic = "ROUTE_PENALTIES"
+subsystem = "core"
+
+[layout.guest_low]
+value = 0x00010000
+semantic = "GUEST_LOW"
+subsystem = "core"
+
+[projection.agent_descriptor]
+value = 0x00000024
+semantic = "AGENT_DESCRIPTOR"
+subsystem = "guest-layout"
+
+[projection.agent_motion_start]
+value = 0x00000004
+semantic = "AGENT_MOTION_START"
+subsystem = "guest-layout"
+
+[projection.agent_motion_end]
+value = 0x0000001C
+semantic = "AGENT_MOTION_END"
+subsystem = "guest-layout"
+
+[layout.image_base]
+value = 0x00400000
+semantic = "IMAGE_BASE"
+subsystem = "core"
+
+[resource.hq_last_month_expenses_electronics]
+value = 0xE8EAABB7
+semantic = "HqLastMonthExpenses(HqKind::Electronics)"
+subsystem = "core"
+source_name = "ElectronicsSpecialtyLastMonthExpenses"
+
+[resource.hq_last_month_expenses_oil]
+value = 0xC5B31B1F
+semantic = "HqLastMonthExpenses(HqKind::Oil)"
+subsystem = "core"
+source_name = "PetroleumSpecialtyLastMonthExpenses"
+
+[resource.hq_export_revenue_electronics]
+value = 0xC43C44F4
+semantic = "HqExportRevenue(HqKind::Electronics)"
+subsystem = "core"
+source_name = "ElectronicsSpecialtyCurrentMonthIncome"
+
+[resource.hq_export_revenue_oil]
+value = 0x9C2E014C
+semantic = "HqExportRevenue(HqKind::Oil)"
+subsystem = "core"
+source_name = "PetroleumSpecialtyCurrentMonthIncome"
+
+[resource.garbage_dump_capacity]
+value = 0x77EF701C
+semantic = "GarbageDumpCapacity"
+subsystem = "core"
+source_name = "garbageDumpCapacity"
+
+[resource.oil_crude_capacity]
+value = 0xD3C17458
+semantic = "OilCrudeCapacity"
+subsystem = "core"
+source_name = "oilCrudeCapacity"
+
+[resource.ore_raw_capacity]
+value = 0x415586B3
+semantic = "OreRawCapacity"
+subsystem = "core"
+source_name = "oreRawCapacity"
+
+[resource.freight_capacity_global]
+value = 0xEECB8997
+semantic = "FreightCapacityGlobal"
+subsystem = "core"
+source_name = "freightCapacityGlobal"
+
+[resource.omega_freight_capacity]
+value = 0xA55F9E67
+semantic = "OmegaFreightCapacity"
+subsystem = "core"
+source_name = "OmegaFreightCapacity"
+
+[resource.garbage]
+value = 0x7CB23A4E
+semantic = "Garbage"
+subsystem = "core"
+source_name = "Garbage"
+
+[resource.recyclables]
+value = 0x20D9409E
+semantic = "Recyclables"
+subsystem = "core"
+source_name = "Recyclables"
+
+[resource.power]
+value = 0x8E8B4E10
+semantic = "Power"
+subsystem = "core"
+source_name = "Power"
+
+[resource.water]
+value = 0x9E3C3DFA
+semantic = "Water"
+subsystem = "core"
+source_name = "Water"
+
+[resource.sewage]
+value = 0xCD1DDC35
+semantic = "Sewage"
+subsystem = "core"
+source_name = "Sewage"
+
+[resource.freight]
+value = 0xBDC71042
+semantic = "Freight"
+subsystem = "core"
+source_name = "Freight"
+
+[resource.omega]
+value = 0x22D2BE92
+semantic = "Omega"
+subsystem = "core"
+source_name = "Omega"
+
+[resource.coal]
+value = 0xCEC5890C
+semantic = "Coal"
+subsystem = "core"
+source_name = "Coal"
+
+[resource.ore]
+value = 0x96CF3B07
+semantic = "Ore"
+subsystem = "core"
+source_name = "OreRaw"
+
+[resource.crude_oil]
+value = 0xBF75DC04
+semantic = "CrudeOil"
+subsystem = "core"
+source_name = "OilCrude"
+
+[resource.alloy]
+value = 0x1E16CFE6
+semantic = "Alloy"
+subsystem = "core"
+source_name = "Alloy"
+
+[resource.plastic]
+value = 0x27638C5B
+semantic = "Plastic"
+subsystem = "core"
+source_name = "Plastic"
+
+[resource.processors]
+value = 0xE9CCF5E2
+semantic = "Processors"
+subsystem = "core"
+source_name = "Processors"
+
+[resource.computers]
+value = 0x8DA94C6A
+semantic = "Computers"
+subsystem = "core"
+source_name = "Computer"
+
+[resource.tvs]
+value = 0xB8B5DD59
+semantic = "Tvs"
+subsystem = "core"
+source_name = "Television"
+
+[resource.metal]
+value = 0x9375C65E
+semantic = "Metal"
+subsystem = "core"
+source_name = "Metal"
+
+[resource.fuel]
+value = 0x9EA37DD1
+semantic = "Fuel"
+subsystem = "core"
+source_name = "Fuel"
+
+[resource.electronics]
+value = 0xBEE1C73E
+semantic = "Electronics"
+subsystem = "core"
+source_name = "Electronics"
